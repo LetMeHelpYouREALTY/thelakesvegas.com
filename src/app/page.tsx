@@ -308,6 +308,44 @@ export default function Home() {
                   <strong className="text-slate-800">Common ZIPs:</strong>{" "}
                   {theLakesGeo.postalCodes.join(", ")} (verify on each listing).
                 </p>
+                <h3 className="text-xl font-bold text-slate-900 mb-3 mt-2">About The Lakes</h3>
+                <p className="text-slate-700 leading-relaxed mb-4">
+                  The Lakes is a resale community in west Las Vegas centered on the
+                  roughly 30-acre Lake Sahara, within about two square miles and
+                  primarily ZIP 89117. It is generally bounded by West Sahara Avenue
+                  (north), South Durango Drive (east), West Desert Inn Road (south),
+                  and South Hualapai Way (west). The Lakes is not part of Summerlin and
+                  is not the same place as Lake Las Vegas in Henderson.
+                </p>
+                <ul className="list-disc pl-5 text-slate-700 space-y-2 mb-4">
+                  <li>
+                    Local streets include Lake East Dr, Lake North Dr, Crystal Water Way,
+                    Fort Apache Rd, and Grand Canyon Dr.
+                  </li>
+                  <li>
+                    Housing ranges from lakefront and water-view homes to interior lots,
+                    townhomes, and condos—not every home is on the water, and dock
+                    rights vary by property.
+                  </li>
+                  <li>
+                    Lake Sahara is a private lake of about 30 acres. The Lakes Association
+                    is the HOA for the gated community around the lake; many other homes in
+                    The Lakes belong to separate neighborhood or condo associations, so
+                    confirm which associations apply to each address.
+                  </li>
+                  <li>
+                    Much of the Lake Sahara shoreline is tied to private residential
+                    parcels—verify lake and dock access on each listing.
+                  </li>
+                </ul>
+                <p className="mb-6">
+                  <Link
+                    href="/home-valuation"
+                    className="text-blue-600 hover:underline font-semibold"
+                  >
+                    What&apos;s my home worth in The Lakes?
+                  </Link>
+                </p>
                 <div className="flex flex-col sm:flex-row gap-3">
                   <a
                     href={mapsSearchUrl}

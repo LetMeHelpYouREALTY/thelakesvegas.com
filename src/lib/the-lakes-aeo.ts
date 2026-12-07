@@ -19,7 +19,7 @@ export const theLakesGeo = {
   region: "NV",
   country: "US",
   /** Common ZIPs for the area (verify against USPS/GBP) */
-  postalCodes: ["89128", "89129"] as const,
+  postalCodes: ["89117"] as const,
   latitude: 36.198,
   longitude: -115.262,
   summary:
@@ -36,12 +36,12 @@ export const theLakesHomeFaqItems: TheLakesFaqItem[] = [
   {
     question: "Where is The Lakes Las Vegas located?",
     answer:
-      "The Lakes Las Vegas is located in west Las Vegas in Clark County, Nevada—west of the central Strip corridor and convenient to Summerlin and the western 215 beltway. It is part of the Las Vegas Valley and is commonly associated with west Las Vegas and 89128/89129 ZIP codes (confirm exact address with listings and tax records).",
+      "The Lakes Las Vegas is located in west Las Vegas in Clark County, Nevada—west of the central Strip corridor and convenient to Summerlin and the western 215 beltway. It is part of the Las Vegas Valley and is commonly associated with ZIP 89117 (confirm exact address with listings and tax records).",
   },
   {
     question: "What ZIP codes are associated with The Lakes Las Vegas?",
     answer:
-      "Many homes in The Lakes Las Vegas fall in the 89128 and 89129 ZIP codes. Always verify the ZIP for a specific property on the MLS listing, county records, and your purchase contract.",
+      "Most homes in The Lakes Las Vegas are in ZIP 89117. Always verify the ZIP for a specific property on the MLS listing, county records, and your purchase contract.",
   },
   {
     question: "How do I find homes for sale in The Lakes Las Vegas?",
