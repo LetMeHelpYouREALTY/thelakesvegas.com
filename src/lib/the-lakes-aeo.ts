@@ -76,6 +76,6 @@ export const theLakesHomeFaqItems: TheLakesFaqItem[] = [
   {
     question: "How do I contact Dr. Jan Duffy about The Lakes Las Vegas real estate?",
     answer:
-      `Call or text (702) 500-1942 or email ${agentInfo.email}. Office: Berkshire Hathaway HomeServices Nevada Properties, 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. License ${agentInfo.license}.`,
+      `Call or text (702) 500-1942 or email ${agentInfo.email}. Brokerage: Berkshire Hathaway HomeServices Nevada Properties. License ${agentInfo.license}.`,
   },
 ];

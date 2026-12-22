@@ -1,5 +1,5 @@
 import { theLakesGeo } from "@/lib/the-lakes-aeo";
-import { agentInfo, officeInfo } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 
 type LocalServiceAreaBlurbProps = {
   /** Short topic phrase, e.g. "Investment property guidance" */
@@ -36,7 +36,7 @@ export default function LocalServiceAreaBlurb({
       <strong className="text-slate-800">{topic}</strong> across{" "}
       {formatAreaList(areas)}.{" "}
       {agentInfo.name}, {agentInfo.title} (License {agentInfo.license}) with{" "}
-      {agentInfo.brokerage} — office: {officeInfo.address.full}. Call{" "}
+      {agentInfo.brokerage}. Call{" "}
       <a href={agentInfo.phoneTel} className="font-semibold text-blue-600 hover:underline">
         {agentInfo.phone}
       </a>

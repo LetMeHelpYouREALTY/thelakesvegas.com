@@ -363,7 +363,7 @@ export default function Home() {
                   </a>
                 </div>
                 <p className="mt-6 text-sm text-slate-500">
-                  {officeInfo.name} · {officeInfo.address.full}
+                  {officeInfo.name} · License S.0197614.LLC
                 </p>
               </div>
               <div className="rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white min-h-[280px]">
