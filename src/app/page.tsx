@@ -452,31 +452,36 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
-                Las Vegas Real Estate Market | January 2026
+                Las Vegas Valley Market, November 2026
               </h2>
               <p className="text-slate-300">
-                Current market data from Berkshire Hathaway HomeServices Nevada Properties
+                Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
               </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">$450K</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="text-green-400 text-sm">+4.2% YoY</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">$476K</div>
+                <div className="text-slate-300 text-sm">Median Single-Family Price</div>
+                <div className="text-slate-400 text-sm">Down 2.7% from a year ago</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Avg Days on Market</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">69.2%</div>
+                <div className="text-slate-300 text-sm">Homes Sold Within 60 Days</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">7,753</div>
+                <div className="text-slate-300 text-sm">Single-Family Homes for Sale</div>
+                <div className="text-slate-400 text-sm">Up 10.2% from a year ago</div>
               </div>
               <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-4xl md:text-5xl font-bold text-blue-400 mb-2">Nearly 7</div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
+                <div className="text-slate-400 text-sm">Five months a year ago</div>
               </div>
             </div>
+            <p className="text-center text-slate-300 text-sm max-w-3xl mx-auto mt-8">
+              In ZIP 89117, which includes The Lakes, the median sale price was $442,500 in November 2026, up 0.6% from a year earlier, with 34 homes sold and a median of 34 days on market. Source: Rechat market data, November 2026.
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/market-report"

@@ -69,7 +69,7 @@ const buyersHubFaqs = [
   {
     question: "How competitive is the Las Vegas housing market?",
     answer:
-      "The Las Vegas market is moderately competitive with 2.1 months of inventory—a slight seller's market. Well-priced homes in desirable areas like Summerlin and Henderson often receive multiple offers within the first week. Having a pre-approval and experienced agent gives you a significant advantage.",
+      "Las Vegas REALTORS® reported nearly a seven-month supply valley-wide in November 2026, above the roughly six months usually called balanced, so buyers have more homes to choose from and more room to negotiate. Well-priced homes still sell: 69.2% sold within 60 days. Having a pre-approval and experienced agent gives you a significant advantage.",
   },
   {
     question: "What are the best neighborhoods for families in Las Vegas?",
@@ -405,29 +405,32 @@ export default function BuyersPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Buyer Market Statistics | January 2026
+              Las Vegas Valley Market for Buyers, November 2026
             </h2>
+            <p className="text-blue-200 text-sm text-center mb-4">
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
+            </p>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
-              Understanding the current market helps you make informed decisions about timing, 
-              pricing, and negotiation strategies. Here's a snapshot of what buyers are facing 
-              in the Las Vegas market right now.
+              Buyers have more homes to choose from than a year ago and more room to negotiate,
+              and prices are slightly below last year. Here's what buyers are facing across the
+              valley.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">$450K</div>
-                <div className="text-blue-200 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold mb-1">$476K</div>
+                <div className="text-blue-200 text-sm">Median Single-Family Price</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">4,850</div>
-                <div className="text-blue-200 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold mb-1">7,753</div>
+                <div className="text-blue-200 text-sm">Single-Family Homes for Sale</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-blue-200 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold mb-1">69.2%</div>
+                <div className="text-blue-200 text-sm">Sold Within 60 Days</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">+4.2%</div>
-                <div className="text-blue-200 text-sm">Year-Over-Year</div>
+                <div className="text-3xl font-bold mb-1">Nearly 7</div>
+                <div className="text-blue-200 text-sm">Months of Supply</div>
               </div>
             </div>
           </section>

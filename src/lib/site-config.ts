@@ -140,17 +140,34 @@ export const openHouseWeekend: OpenHouseWeekendConfig = {
   mlsAttribution: "",
 };
 
-// Market Statistics (Updated January 2026)
+// Market Statistics — Las Vegas valley, November 2026 (released Dec 8, 2026)
+// Source: Las Vegas REALTORS®, https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf
+// Valley-wide figures only. ZIP 89117 (The Lakes): Rechat market data,
+// November 2026 — median $442,500 (+0.6% from a year earlier), 34 sold,
+// median 34 days on market.
 export const marketStats = {
-  lastUpdated: "January 2026",
+  lastUpdated: "December 2026",
   lasVegas: {
-    medianPrice: 450000,
-    medianPriceFormatted: "$450,000",
-    yearOverYearChange: "+4.2%",
-    daysOnMarket: 28,
-    activeListings: 4850,
-    closedSales: 2340,
-    inventoryMonths: 2.1,
+    period: "November 2026",
+    source: "Las Vegas REALTORS®",
+    medianPrice: 476000,
+    medianPriceFormatted: "$476,000",
+    priceChange: "Down 2.7% from a year ago",
+    condoMedianPriceFormatted: "$263,500",
+    soldWithin60DaysPct: 69.2,
+    singleFamilyForSale: 7753,
+    totalSales: 1602,
+    cashSalesPct: 26.7,
+    monthsSupply: "Nearly 7",
+  },
+  zip89117: {
+    period: "November 2026",
+    source: "Rechat market data",
+    medianPrice: 442500,
+    medianPriceFormatted: "$442,500",
+    priceChange: "Up 0.6% from a year earlier",
+    homesSold: 34,
+    medianDaysOnMarket: 34,
   },
   henderson: {
     medianPrice: 485000,
@@ -387,7 +404,7 @@ export const commonFAQs = {
     {
       question: "How long will it take to sell my home?",
       answer:
-        "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        "In November 2026, 69.2% of homes across the Las Vegas valley sold within 60 days (Las Vegas REALTORS®). Luxury homes may take longer. With nearly a seven-month supply, pricing strategy is crucial—overpriced homes can sit for months.",
     },
     {
       question: "What do I need to do to prepare my home for sale?",

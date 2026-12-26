@@ -397,7 +397,7 @@ export default function LuxuryHomesPage() {
                 },
                 {
                   q: "How long do luxury homes take to sell in Las Vegas?",
-                  a: "Luxury homes average 45 days on market, longer than the overall market average of 28 days. However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
+                  a: "Luxury homes usually take longer to sell than the overall market, where 69.2% of Las Vegas valley homes sold within 60 days in November 2026 (Las Vegas REALTORS®). However, exceptional properties priced correctly can sell quickly, sometimes within weeks. Marketing strategy and pricing are crucial at this level—overpricing can lead to properties sitting for months.",
                 },
                 {
                   q: "Can I sell my luxury home privately without public listing?",

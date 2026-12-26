@@ -10,8 +10,8 @@ import { combineSchemas, generateBreadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = buildPageMetadata({
   path: "/market-report",
-  title: "Las Vegas Real Estate Market Report January 2026 | Berkshire Hathaway HomeServices",
-  description: "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Berkshire Hathaway HomeServices Nevada Properties.",
+  title: "Las Vegas Real Estate Market Report November 2026 | Berkshire Hathaway HomeServices",
+  description: "Las Vegas valley housing numbers for November 2026 from Las Vegas REALTORS®, plus ZIP 89117 figures for The Lakes area: median prices, homes for sale, months of supply, and what they mean for buyers and sellers.",
   keywords: [
     "Las Vegas real estate market",
     "Las Vegas home prices 2026",
@@ -25,13 +25,14 @@ export const metadata: Metadata = buildPageMetadata({
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Las Vegas Real Estate Market Report - November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
+  datePublished: "2026-12-26",
+  isBasedOn: "https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -62,48 +63,53 @@ export default function MarketReportPage() {
               Las Vegas Real Estate Market Report
             </h1>
             <p className="text-xl text-slate-600">
-              January 2026 | Expert analysis from{" "}
+              November 2026 numbers | Expert analysis from{" "}
               <strong>Berkshire Hathaway HomeServices Nevada Properties</strong>
             </p>
           </div>
 
           {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              Las Vegas Valley Market, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$450,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">28</div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">4,850</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
-                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">2.1</div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">$476,000</div>
+                <div className="text-slate-300 text-sm">Median Single-Family Price</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  <TrendingDown className="h-4 w-4 mr-1" />
+                  Down 2.7% from a year ago
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">69.2%</div>
+                <div className="text-slate-300 text-sm">Homes Sold Within 60 Days</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  59.8% of condos and townhomes
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">7,753</div>
+                <div className="text-slate-300 text-sm">Single-Family Homes for Sale</div>
+                <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
+                  Up 10.2% from a year ago
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">Nearly 7</div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  Five months a year ago
                 </div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              In ZIP 89117, which includes The Lakes, the median sale price was $442,500 in November 2026, up 0.6% from a year earlier, with 34 homes sold and a median of 34 days on market. Source: Rechat market data, November 2026.
+            </p>
           </section>
 
           {/* Area Breakdown */}
@@ -113,13 +119,6 @@ export default function MarketReportPage() {
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                {
-                  area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
-                },
                 {
                   area: "Henderson",
                   median: "$485,000",
@@ -221,10 +220,10 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
+                  <li>• Supply is above the roughly 6 months usually called balanced</li>
                   <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Median price $476,000, down 2.7% from a year ago</li>
+                  <li>• 69.2% of homes sold within 60 days</li>
                 </ul>
               </div>
             </div>
@@ -282,11 +281,11 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
+                  a: "The valley median single-family price was $476,000 in November 2026, down 2.7% from a year ago (Las Vegas REALTORS®), and buyers have more homes to choose from. Nobody can time the bottom; with nearly a seven-month supply, buyers can negotiate now rather than wait. Ask for a live CMA on the streets you want.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: "Las Vegas REALTORS® reported nearly a seven-month supply valley-wide in November 2026, up from five months a year earlier and above the roughly six months usually called balanced. Buyers have more homes to choose from and more room to negotiate, and prices are slightly below last year. Proper pricing still wins.",
                 },
                 {
                   q: "What's happening with interest rates?",
@@ -324,7 +323,7 @@ export default function MarketReportPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 2026 · Valley figures: Las Vegas REALTORS®, November 2026 · ZIP 89117: Rechat market data</div>
       </main>
       <RealScoutListings />
       <Footer />

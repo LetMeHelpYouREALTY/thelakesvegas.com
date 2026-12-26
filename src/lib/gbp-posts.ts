@@ -20,17 +20,18 @@ export interface GBPPost {
 // Template posts - Rotate these weekly
 export const gbpPostTemplates: GBPPost[] = [
   {
-    id: "market-update-jan-2026",
+    id: "market-update-nov-2026",
     type: "update",
-    title: "Las Vegas Real Estate Market Update - January 2026",
-    content: `The Las Vegas housing market remains strong heading into 2026! Here's what buyers and sellers need to know:
+    title: "Las Vegas Real Estate Market Update - November 2026",
+    content: `Here are the latest Las Vegas valley numbers from Las Vegas REALTORS® (November 2026, valley-wide):
 
-📊 Median home price: $450,000 (+4.2% YoY)
-🏠 Active listings: 4,850 homes
-⏱️ Average days on market: 28 days
-📈 Inventory: 2.1 months (seller's market)
+📊 Median single-family home price: $476,000 (down 2.7% from a year ago)
+🏢 Median condo/townhome price: $263,500
+🏠 Single-family homes for sale without offers: 7,753 (up 10.2% from a year ago)
+⏱️ 69.2% of homes sold within 60 days
+📈 Nearly a 7-month supply: buyers have more homes to choose from and more room to negotiate
 
-Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, now is a great time to make your move.
+Near The Lakes, ZIP 89117 had a $442,500 median sale price in November 2026 (Rechat market data).
 
 Call Dr. Jan Duffy at (702) 500-1942 for a free market analysis of your home or neighborhood.`,
     cta: {
@@ -121,9 +122,9 @@ Call (702) 500-1942 to start your homeownership journey.`,
 5️⃣ Work with an agent who knows your neighborhood
 
 Current seller stats:
-📈 +4.2% appreciation YoY
-⏱️ 28 days average time to sell
-💰 98.5% list-to-sale ratio
+📉 Valley median $476,000, down 2.7% from a year ago (Las Vegas REALTORS®, Nov 2026)
+⏱️ 69.2% of homes sold within 60 days
+💵 26.7% of sales were cash
 
 Get a free home valuation from Dr. Jan Duffy: (702) 500-1942`,
     cta: {
