@@ -514,16 +514,16 @@ export default function Home() {
                     price: "West Las Vegas",
                     href: "/#geography-the-lakes",
                   },
-                  { name: "Summerlin", price: "$625K", slug: "summerlin" },
-                  { name: "Henderson", price: "$485K", slug: "henderson" },
-                  { name: "Green Valley", price: "$520K", slug: "green-valley" },
-                  { name: "The Ridges", price: "$2.5M", slug: "the-ridges" },
-                  { name: "Southern Highlands", price: "$750K", slug: "southern-highlands" },
-                  { name: "North Las Vegas", price: "$385K", slug: "north-las-vegas" },
-                  { name: "Skye Canyon", price: "$550K", slug: "skye-canyon" },
-                  { name: "Centennial Hills", price: "$495K", slug: "centennial-hills" },
-                  { name: "Inspirada", price: "$525K", slug: "inspirada" },
-                  { name: "Mountains Edge", price: "$475K", slug: "mountains-edge" },
+                  { name: "Summerlin", price: "$445K–$1M", slug: "summerlin" },
+                  { name: "Henderson", price: "$472K", slug: "henderson" },
+                  { name: "Green Valley", price: "$400K", slug: "green-valley" },
+                  { name: "The Ridges", price: "$1M", slug: "the-ridges" },
+                  { name: "Southern Highlands", price: "$497K", slug: "southern-highlands" },
+                  { name: "North Las Vegas", price: "$408K", slug: "north-las-vegas" },
+                  { name: "Skye Canyon", price: "$532K", slug: "skye-canyon" },
+                  { name: "Centennial Hills", price: "$565K", slug: "centennial-hills" },
+                  { name: "Inspirada", price: "$478K", slug: "inspirada" },
+                  { name: "Mountains Edge", price: "$470K", slug: "mountains-edge" },
                 ] as const
               ).map((area) => {
                 const href =
@@ -538,12 +538,15 @@ export default function Home() {
                     {area.name}
                   </h3>
                   <p className="text-sm text-slate-500">
-                    {"href" in area ? area.price : `From ${area.price}`}
+                    {"href" in area ? area.price : `Median ${area.price}`}
                   </p>
                 </Link>
               );
               })}
             </div>
+            <p className="text-center text-xs text-slate-500 mt-4">
+              November 2026 median sale prices by city or main ZIP code. Source: Rechat market data, November 2026.
+            </p>
             <div className="text-center mt-8">
               <Link
                 href="/neighborhoods"

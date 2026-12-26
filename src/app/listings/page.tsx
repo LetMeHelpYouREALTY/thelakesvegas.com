@@ -82,38 +82,38 @@ const neighborhoods = [
   {
     name: "Summerlin",
     description: "Master-planned community with Red Rock views, nearby public schools, and 150+ parks",
-    medianPrice: "$625,000",
-    daysOnMarket: 22,
+    medianPrice: "$1,000,000 (ZIP 89135)",
+    daysOnMarket: 45,
   },
   {
     name: "Henderson",
     description: "Nevada's second-largest city with master-planned communities and public crime data",
-    medianPrice: "$485,000",
-    daysOnMarket: 24,
+    medianPrice: "$472,375",
+    daysOnMarket: 37,
   },
   {
     name: "Green Valley",
     description: "Established Henderson community with mature landscaping and golf courses",
-    medianPrice: "$520,000",
-    daysOnMarket: 26,
+    medianPrice: "$400,000 (ZIP 89014)",
+    daysOnMarket: 28,
   },
   {
     name: "Southern Highlands",
     description: "Guard-gated luxury community with championship golf and mountain views",
-    medianPrice: "$750,000",
-    daysOnMarket: 32,
+    medianPrice: "$497,450 (ZIP 89141)",
+    daysOnMarket: 46,
   },
   {
     name: "North Las Vegas",
     description: "Affordable new construction and growing infrastructure",
-    medianPrice: "$385,000",
-    daysOnMarket: 18,
+    medianPrice: "$408,000",
+    daysOnMarket: 35,
   },
   {
     name: "Skye Canyon",
     description: "Newer master-planned community with modern amenities and mountain access",
-    medianPrice: "$550,000",
-    daysOnMarket: 20,
+    medianPrice: "$532,000 (ZIP 89166)",
+    daysOnMarket: 44,
   },
 ];
 
@@ -198,7 +198,7 @@ export default function ListingsPage() {
               The Las Vegas real estate market offers exceptional value compared to California and 
               other western states. With no state income tax and housing prices 40-60% lower than 
               coastal cities, your dollar stretches further in Southern Nevada. Here's what you can 
-              expect at different price points in the current January 2026 market.
+              expect at different price points.
             </p>
             <div className="space-y-4">
               {priceRanges.map((price, index) => (
@@ -241,8 +241,8 @@ export default function ListingsPage() {
                   <h3 className="font-bold text-lg text-slate-900 mb-2">{neighborhood.name}</h3>
                   <p className="text-slate-600 text-sm mb-4">{neighborhood.description}</p>
                   <div className="flex justify-between text-sm">
-                    <span className="text-slate-500">Median: <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
-                    <span className="text-slate-500">DOM: <strong className="text-slate-900">{neighborhood.daysOnMarket} days</strong></span>
+                    <span className="text-slate-500">Median (Nov 2026): <strong className="text-slate-900">{neighborhood.medianPrice}</strong></span>
+                    <span className="text-slate-500">Days on market: <strong className="text-slate-900">{neighborhood.daysOnMarket}</strong></span>
                   </div>
                 </div>
               ))}
@@ -507,7 +507,7 @@ export default function ListingsPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <Footer />
     </>

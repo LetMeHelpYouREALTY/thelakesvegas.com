@@ -13,7 +13,7 @@ import { neighborhoodPageGraph } from "@/lib/neighborhood-page-graph";
 export const metadata: Metadata = buildPageMetadata({
   path: "/neighborhoods/mountains-edge",
   title: "Berkshire Hathaway HomeServices Mountains Edge | Southwest Las Vegas",
-  description: "Find Mountains Edge homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this southwest Las Vegas community. Median price $475K. Call (702) 500-1942.",
+  description: "Find Mountains Edge homes with Berkshire Hathaway HomeServices Nevada Properties. Dr. Jan Duffy specializes in this southwest Las Vegas community. Call (702) 500-1942.",
   keywords: [
     "Berkshire Hathaway HomeServices Mountains Edge",
     "Mountains Edge homes for sale",
@@ -27,7 +27,7 @@ const mountainsEdgeNeighborhoodFaqs = [
   {
     question: "What is the current median home price in Mountains Edge?",
     answer:
-      "As of January 2026, Mountains Edge's median home price is $475,000, up 4.5% year-over-year. Prices range from $380,000 for smaller homes to over $750,000 for larger properties with mountain and Strip views.",
+      "Mountains Edge is inside ZIP 89178, where the median sale price was $469,750 in November 2026, with 23 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Mountains Edge itself.",
   },
   {
     question: "What makes Mountains Edge different from other Las Vegas communities?",
@@ -92,27 +92,37 @@ export default function MountainsEdgePage() {
 
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Mountains Edge Market | January 2026
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              ZIP 89178 home sales, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              ZIP 89178, which includes Mountains Edge · Source: Rechat market data, November 2026
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$475,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$469,750</div>
+                <div className="text-slate-300 text-sm">Median Sale Price</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">27 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">23</div>
+                <div className="text-slate-300 text-sm">Homes Sold</div>
+                <div className="text-slate-400 text-xs mt-1">In November 2026</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">234</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">209</div>
+                <div className="text-slate-300 text-sm">Homes for Sale</div>
+                <div className="text-slate-400 text-xs mt-1">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+4.5%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">37 Days</div>
+                <div className="text-slate-300 text-sm">Median Days on Market</div>
+                <div className="text-slate-400 text-xs mt-1">Homes sold in November</div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              ZIP 89178 also takes in neighborhoods outside Mountains Edge, so ask us for Mountains Edge sales on their own.
+            </p>
           </section>
 
           {/* Main Content */}
@@ -166,10 +176,7 @@ export default function MountainsEdgePage() {
                     <h4 className="font-bold text-slate-900 text-lg">Exceptional Value</h4>
                   </div>
                   <p className="text-slate-600">
-                    Mountains Edge's median price of $475,000 is roughly $150,000 less than Summerlin
-                    and $50,000 less than Henderson for comparable homes. Buyers get modern
-                    construction, master-planned amenities, and mountain views at prices that
-                    allow for better financial flexibility. It's affordable luxury done right.
+                    In November 2026 the median sale price was $469,750 in ZIP 89178, which includes Mountains Edge, compared with $472,375 in the City of Henderson (Source: Rechat market data, November 2026). Buyers get modern construction, master-planned amenities, and mountain views.
                   </p>
                 </div>
               </div>
@@ -281,11 +288,7 @@ export default function MountainsEdgePage() {
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>234 active listings</strong> with homes averaging
-                <strong> 27 days on market</strong>. The median price of <strong>$475,000</strong>
-                represents steady 4.5% year-over-year appreciation—sustainable growth that suggests
-                continuing value. Properties range from $380,000 for entry-level homes to over
-                $750,000 for larger properties with premium views and upgraded features.
+                In November 2026, 23 homes sold in ZIP 89178, which includes Mountains Edge, at a median price of $469,750, and 209 homes were for sale. Source: Rechat market data, November 2026. For the whole Las Vegas Valley, Las Vegas REALTORS® reported a $476,000 single-family median for November 2026, down 2.7% from a year earlier, with nearly a 7-month supply of homes.
               </p>
               <p>
                 Working with <strong>Berkshire Hathaway HomeServices</strong> in Mountains Edge means
@@ -341,7 +344,7 @@ export default function MountainsEdgePage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

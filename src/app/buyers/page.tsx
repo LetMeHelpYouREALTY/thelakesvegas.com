@@ -127,12 +127,12 @@ const buyingSteps = [
 ];
 
 const neighborhoods = [
-  { name: "Summerlin", price: "$625K", description: "Master-planned community with Red Rock views" },
-  { name: "Henderson", price: "$485K", description: "Master-planned communities and parks" },
-  { name: "Green Valley", price: "$520K", description: "Established with mature landscaping" },
-  { name: "The Ridges", price: "$2.5M", description: "Ultra-luxury guard-gated estates" },
-  { name: "North Las Vegas", price: "$385K", description: "Affordable new construction" },
-  { name: "Southern Highlands", price: "$750K", description: "Golf course community" },
+  { name: "Summerlin", price: "$445K–$1M", description: "Master-planned community with Red Rock views" },
+  { name: "Henderson", price: "$472K", description: "Master-planned communities and parks" },
+  { name: "Green Valley", price: "$400K", description: "Mature trees and landscaping" },
+  { name: "The Ridges", price: "$1M", description: "Ultra-luxury guard-gated estates" },
+  { name: "North Las Vegas", price: "$408K", description: "Affordable new construction" },
+  { name: "Southern Highlands", price: "$497K", description: "Golf course community" },
 ];
 
 export default function BuyersPage() {
@@ -472,7 +472,7 @@ export default function BuyersPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 26, 2026</div>
       </main>
       <RealScoutListings />
       <Footer />

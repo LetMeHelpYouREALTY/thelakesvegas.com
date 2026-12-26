@@ -117,42 +117,41 @@ export default function MarketReportPage() {
             <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
               Market Data by Area
             </h2>
+            <p className="text-sm text-slate-500 text-center -mt-4 mb-8">
+              November 2026 · Source: Rechat market data. All home types. ZIP codes do not
+              match neighborhood lines exactly.
+            </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 {
-                  area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
+                  area: "City of Henderson",
+                  median: "$472,375",
+                  sold: "238",
+                  dom: 37,
                 },
                 {
-                  area: "Summerlin",
-                  median: "$625,000",
-                  change: "+6.8%",
-                  dom: 22,
-                  trend: "up",
-                },
-                {
-                  area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "+3.2%",
-                  dom: 32,
-                  trend: "up",
-                },
-                {
-                  area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "+7.2%",
-                  dom: 35,
-                  trend: "up",
-                },
-                {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
+                  area: "ZIP 89135 (Summerlin South)",
+                  median: "$1,000,000",
+                  sold: "35",
                   dom: 45,
-                  trend: "up",
+                },
+                {
+                  area: "City of North Las Vegas",
+                  median: "$408,000",
+                  sold: "133",
+                  dom: 35,
+                },
+                {
+                  area: "ZIP 89141 (Southern Highlands)",
+                  median: "$497,450",
+                  sold: "26",
+                  dom: 46,
+                },
+                {
+                  area: "ZIP 89117 (The Lakes)",
+                  median: "$442,500",
+                  sold: "34",
+                  dom: 34,
                 },
               ].map((item) => (
                 <div
@@ -162,16 +161,12 @@ export default function MarketReportPage() {
                   <h3 className="font-bold text-lg text-slate-900 mb-4">{item.area}</h3>
                   <div className="space-y-3">
                     <div className="flex justify-between">
-                      <span className="text-slate-600">Median Price</span>
+                      <span className="text-slate-600">Median Sale Price</span>
                       <span className="font-semibold text-slate-900">{item.median}</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-slate-600">YoY Change</span>
-                      <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
-                      >
-                        {item.change}
-                      </span>
+                      <span className="text-slate-600">Homes Sold</span>
+                      <span className="font-semibold text-slate-900">{item.sold}</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-slate-600">Days on Market</span>
@@ -210,7 +205,6 @@ export default function MarketReportPage() {
                 <ul className="space-y-2 text-slate-600">
                   <li>• More inventory = more choices</li>
                   <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
                   <li>• New construction offering incentives</li>
                 </ul>
               </div>
@@ -261,7 +255,7 @@ export default function MarketReportPage() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
                 <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY. The Ridges and
+                  Ask us for recent sales above $1 million. The Ridges and
                   Southern Highlands leading the luxury market.
                 </p>
               </div>
@@ -289,7 +283,7 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
+                  a: "Rates change week to week, so we do not quote one here. Some builders offer rate buydowns, and a lender can give you a current quote. VA and FHA options remain competitive.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
