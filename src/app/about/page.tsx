@@ -252,6 +252,10 @@ export default function AboutPage() {
                     <div className="text-3xl font-bold text-blue-600 mb-1">500+</div>
                     <div className="text-sm text-slate-600">Transactions</div>
                   </div>
+                  <div className="bg-blue-50 rounded-lg p-6 text-center">
+                    <div className="text-3xl font-bold text-blue-600 mb-1">4.9★</div>
+                    <div className="text-sm text-slate-600">Realtor.com (51 reviews, December 2026)</div>
+                  </div>
                 </div>
 
                 {/* Quick Services */}
@@ -390,11 +394,11 @@ export default function AboutPage() {
               What Clients Say About Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Read client reviews on{" "}
+              {agentStats.averageRating.toFixed(1)} stars across {agentStats.reviewCount} reviews on{" "}
               <a href={agentStats.reviewSourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
                 {agentStats.reviewSourceName}
               </a>
-              , and {agentStats.transactionsClosed}+ transactions closed in Las Vegas.
+              {" "}(December 2026), and {agentStats.transactionsClosed}+ transactions closed in Las Vegas.
             </p>
           </section>
 
