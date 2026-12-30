@@ -117,7 +117,7 @@ export interface OpenHouseWeekendConfig {
 }
 
 export const openHouseWeekend: OpenHouseWeekendConfig = {
-  active: true,
+  active: false,
   headline: "Open house this weekend — The Lakes Las Vegas",
   subhead:
     "Saturday & Sunday, March 21–22, 2026 · 12:00 PM – 3:00 PM (Pacific) each day",
