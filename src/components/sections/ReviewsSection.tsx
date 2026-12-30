@@ -9,14 +9,6 @@ export type Review = HomeReview;
 
 export const defaultReviews = homepageTestimonials;
 
-/** Mirrors `agentStats` (Realtor.com profile) — single source for the stars and count shown in the UI */
-export const aggregateRating = {
-  ratingValue: agentStats.averageRating,
-  reviewCount: agentStats.reviewCount,
-  bestRating: 5,
-  worstRating: 1,
-};
-
 interface ReviewsSectionProps {
   /** Custom reviews to display */
   reviews?: Review[];
@@ -39,6 +31,8 @@ export default function ReviewsSection({
   googleReviewsUrl = localSeo.googleReviewsUrl,
   className = "",
 }: ReviewsSectionProps) {
+  if (reviews.length === 0) return null;
+
   return (
     <section className={`py-16 md:py-24 bg-slate-50 ${className}`}>
       <div className="container mx-auto px-4">
@@ -47,32 +41,16 @@ export default function ReviewsSection({
             {title}
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">{subtitle}</p>
-          {/* Aggregate Rating Display */}
-          <div className="flex items-center justify-center gap-2 mt-4">
-            <div className="flex">
-              {[...Array(5)].map((_, i) => (
-                <Star
-                  key={i}
-                  className={`h-6 w-6 ${
-                    i < Math.floor(aggregateRating.ratingValue)
-                      ? "text-yellow-400 fill-yellow-400"
-                      : "text-slate-300"
-                  }`}
-                />
-              ))}
-            </div>
-            <span className="text-lg font-semibold text-slate-900">
-              {aggregateRating.ratingValue.toFixed(1)}
-            </span>
+          <p className="mt-4">
             <a
               href={agentStats.reviewSourceUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="text-slate-600 underline-offset-2 hover:underline"
             >
-              ({aggregateRating.reviewCount} reviews on {agentStats.reviewSourceName})
+              Read reviews on {agentStats.reviewSourceName}
             </a>
-          </div>
+          </p>
         </div>
 
         {reviews.length > 0 && (
@@ -142,7 +120,7 @@ export default function ReviewsSection({
 
 /**
  * Helper to convert reviews to schema format for ReviewSchema component
- * Use with: <ReviewSchema reviews={getReviewSchemaData(reviews)} aggregateRating={aggregateRating} />
+ * Use with: <ReviewSchema reviews={getReviewSchemaData(reviews)} />
  */
 export function getReviewSchemaData(reviews: Review[]) {
   return reviews.map((review) => ({

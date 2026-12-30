@@ -72,9 +72,9 @@ const buyersHubFaqs = [
       "Las Vegas REALTORS® reported nearly a seven-month supply valley-wide in November 2026, above the roughly six months usually called balanced, so buyers have more homes to choose from and more room to negotiate. Well-priced homes still sell: 69.2% sold within 60 days. Having a pre-approval and experienced agent gives you a significant advantage.",
   },
   {
-    question: "What are the best neighborhoods for families in Las Vegas?",
+    question: "Which Las Vegas neighborhoods have the most parks?",
     answer:
-      "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+      "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills have parks, trails, community amenities, and nearby public schools (check zoning with CCSD). Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
   },
 ];
 
@@ -251,7 +251,7 @@ export default function BuyersPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and budget. Whether you're 
-              seeking luxury estates in guard-gated communities, family homes near nearby public schools, 
+              seeking luxury estates in guard-gated communities, multi-bedroom homes near public schools, 
               or affordable new construction, Dr. Jan helps you find the perfect neighborhood. Here's 
               a quick guide to median prices and what each area offers.
             </p>

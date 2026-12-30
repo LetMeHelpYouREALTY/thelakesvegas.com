@@ -19,7 +19,7 @@ export const metadata: Metadata = buildPageMetadata({
     "Centennial Hills homes for sale",
     "Centennial Hills Las Vegas",
     "northwest Las Vegas real estate",
-    "family homes Las Vegas",
+    "homes near parks Las Vegas",
   ],
 });
 
@@ -30,9 +30,9 @@ const centennialHillsNeighborhoodFaqs = [
       "Centennial Hills is inside ZIP 89149, where the median sale price was $564,888 in November 2026, with 37 homes sold across the whole ZIP code. Source: Rechat market data, November 2026. Ask us for recent sales inside Centennial Hills itself.",
   },
   {
-    question: "Is Centennial Hills a good family neighborhood?",
+    question: "What parks and shopping are in Centennial Hills?",
     answer:
-      "Yes, Centennial Hills is one of Las Vegas's best family neighborhoods with nearby public schools, streets, multiple parks including Centennial Hills Park, and convenient shopping at Centennial Center.",
+      "Centennial Hills has multiple parks including Centennial Hills Park, nearby public schools (check zoning with CCSD), and shopping at Centennial Center.",
   },
   {
     question: "How far is Centennial Hills from the Las Vegas Strip?",
@@ -130,14 +130,12 @@ export default function CentennialHillsPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Centennial Hills: Northwest Las Vegas's Established Family Community
+                Centennial Hills: Northwest Las Vegas Homes With Mature Landscaping
               </h2>
               <p>
-                <strong>Centennial Hills</strong> represents the best of established northwest Las Vegas
-                living. While newer communities like Skye Canyon attract attention, Centennial Hills
-                offers something they can't: older neighborhoods with proven schools, established
-                landscaping, and a genuine sense of community built over nearly two decades.
-                <strong> Berkshire Hathaway HomeServices</strong> helps families discover why
+                <strong>Centennial Hills</strong> represents the best of older northwest Las Vegas living. While newer communities like Skye Canyon attract attention, Centennial Hills
+                offers something they can't: older neighborhoods with mature landscaping built over nearly two decades.
+                <strong> Berkshire Hathaway HomeServices</strong> helps buyers discover why
                 Centennial Hills remains one of the valley's most desirable addresses.
               </p>
               <p>
@@ -148,9 +146,8 @@ export default function CentennialHillsPage() {
                 Hills' urban conveniences would suggest.
               </p>
               <p>
-                <strong>Berkshire Hathaway HomeServices Nevada Properties</strong> has represented
-                Centennial Hills families since the community's earliest phases. Dr. Jan Duffy knows
-                which streets offer the best mountain views, which school zones are most sought-after,
+                <strong>Berkshire Hathaway HomeServices Nevada Properties</strong> has represented Centennial Hills buyers and sellers since the community's earliest phases. Dr. Jan Duffy knows
+                which streets offer the best mountain views, which schools are zoned for each address,
                 and which HOAs maintain their communities to the highest standards. This deep local
                 knowledge, combined with the BHHS commitment to client service, ensures Centennial
                 Hills buyers and sellers receive exceptional representation.
@@ -165,8 +162,7 @@ export default function CentennialHillsPage() {
                     <h4 className="font-bold text-slate-900 text-lg">Established Family Community</h4>
                   </div>
                   <p className="text-slate-600">
-                    Centennial Hills has matured into a true community where neighbors know each other
-                    and families put down roots. The area features multiple established parks including
+                    The area features multiple parks including
                     the popular Centennial Hills Park, community events throughout the year, and the
                     kind of neighborhood stability that creates lifelong friendships and strong property values.
                   </p>
@@ -189,13 +185,13 @@ export default function CentennialHillsPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Centennial Hills School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Centennial Hills is served by established, well-regarded schools with proven track records:
+                  Centennial Hills is served by Clark County School District schools. Check zoning with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Ober Elementary (8/10)</li>
+                      <li>• Ober Elementary</li>
                       <li>• Cashman Elementary</li>
                       <li>• Scherkenbach Elementary</li>
                       <li>• Hummel Elementary</li>
@@ -205,7 +201,7 @@ export default function CentennialHillsPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Centennial High School (7/10)</li>
+                      <li>• Centennial High School</li>
                       <li>• Shadow Ridge High School</li>
                       <li>• Arbor View High School</li>
                       <li>• Becker Middle School</li>
@@ -301,32 +297,16 @@ export default function CentennialHillsPage() {
                 partnering with agents who understand the community's evolution and can identify
                 properties that represent genuine value. Dr. Jan Duffy helps buyers look beyond
                 surface features to evaluate factors that matter long-term: construction quality,
-                lot positioning, HOA health, and school quality. That expertise translates into
+                lot positioning, HOA health, and school zoning. That expertise translates into
                 better purchase decisions and stronger long-term investments.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Centennial Hills offers something newer communities are still building: a genuine
-                sense of community. The schools have track records, the neighbors have history, and
-                the landscaping is mature. As a Berkshire Hathaway HomeServices agent, I help families
-                see beyond the shiny new construction to communities that have proven their value
-                over time."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
             </div>
           </section>
 
           <FAQSection
             className="!py-12 bg-slate-50"
             title="Frequently Asked Questions About Centennial Hills"
-            subtitle="Northwest Las Vegas families, schools, and amenities"
+            subtitle="Northwest Las Vegas parks, schools, and amenities"
             faqs={centennialHillsNeighborhoodFaqs}
           />
 
@@ -337,7 +317,7 @@ export default function CentennialHillsPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy, your Berkshire Hathaway HomeServices Centennial Hills expert,
-              for guidance in this established family community.
+              for guidance in this northwest Las Vegas community.
             </p>
             <a
               href="tel:+17025001942"

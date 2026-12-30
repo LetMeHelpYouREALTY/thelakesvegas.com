@@ -42,12 +42,12 @@ const greenValleyNeighborhoodFaqs = [
   {
     question: "What makes Green Valley different from newer Henderson communities?",
     answer:
-      "Green Valley, established in 1988, offers what newer communities can't: mature trees, established schools with proven track records, larger lots, and a genuine sense of community built over 35+ years.",
+      "Green Valley, developed starting in 1988, offers what newer communities can't: mature trees, larger lots, and 35+ years of finished landscaping. Check school zoning with CCSD for any address.",
   },
   {
     question: "Is Green Valley a good investment?",
     answer:
-      "Green Valley has shown consistent appreciation due to its prime Henderson location, established infrastructure, and ongoing demand from families seeking nearby public schools and safety. BHHS agents can provide detailed market analysis.",
+      "Green Valley has shown consistent appreciation due to its prime Henderson location and mature infrastructure. BHHS agents can provide detailed market analysis.",
   },
 ];
 
@@ -61,7 +61,7 @@ const greenValleyPageSchemas = combineSchemas(
     name: "Green Valley",
     slug: "green-valley",
     description:
-      "Established Henderson community with mature landscaping, excellent amenities, and nearby public schools",
+      "Henderson community built from the 1970s on, with mature landscaping, amenities, and nearby public schools",
     latitude: 36.0275,
     longitude: -115.0539,
     containedIn: "Henderson",
@@ -141,28 +141,24 @@ export default function GreenValleyPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Green Valley: Where Henderson Families Have Thrived for 35+ Years
+                Green Valley: 35+ Years of Mature Landscaping in Henderson
               </h2>
               <p>
                 <strong>Green Valley</strong> holds a special place in Henderson's history as the city's
                 original master-planned community. Established in 1988, Green Valley pioneered the concept
                 of thoughtfully designed neighborhoods in Southern Nevada—long before master-planned
                 communities became the norm. Today, <strong>Berkshire Hathaway HomeServices</strong>
-                continues to serve Green Valley families, helping new generations discover what long-time
-                residents already know: this is one of the best places to live in Nevada.
+                continues to serve Green Valley buyers and sellers.
               </p>
               <p>
                 What makes Green Valley unique is something that can't be replicated: time. Over three
-                decades, the community has matured into a verdant oasis with towering trees, established
-                landscaping, and a genuine neighborhood feel. While newer communities offer shiny amenities,
-                Green Valley offers something more valuable—proven schools with track records of excellence,
-                neighbors who've built lifelong friendships, and the kind of community cohesion that only
-                develops over generations.
+                decades, the community has matured into a verdant oasis with towering trees, mature landscaping, and a genuine neighborhood feel. While newer communities offer shiny amenities,
+                Green Valley offers tree-lined streets, larger lots, and finished parks and trails.
               </p>
               <p>
                 <strong>Berkshire Hathaway HomeServices Nevada Properties</strong> agents have been selling
                 homes in Green Valley since the beginning. Dr. Jan Duffy knows which streets offer the best
-                mountain views, which school zones are most sought-after, and which HOAs maintain their
+                mountain views, which schools are zoned for each address, and which HOAs maintain their
                 communities to the highest standards. This institutional knowledge, combined with the
                 resources and reputation of BHHS, gives Green Valley buyers and sellers a distinct advantage.
               </p>
@@ -177,7 +173,7 @@ export default function GreenValleyPage() {
                   </div>
                   <p className="text-slate-600">
                     Green Valley's 35+ years of growth have created tree-lined streets and lush landscaping
-                    that newer communities simply can't match. The established vegetation provides shade,
+                    that newer communities simply can't match. The mature vegetation provides shade,
                     privacy, and a sense of permanence. Many homes feature larger lots than you'll find in
                     newer developments, with mature fruit trees and professional landscaping.
                   </p>
@@ -200,14 +196,13 @@ export default function GreenValleyPage() {
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Green Valley School Districts</h3>
               <div className="not-prose bg-white border border-slate-200 rounded-xl p-6">
                 <p className="text-slate-700 mb-4">
-                  Green Valley is home to some of Henderson's most nearby public schools with 35+ years
-                  of proven excellence:
+                  Green Valley is served by Clark County School District schools. Check zoning with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Elementary Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Elise L. Wolff Elementary (9/10)</li>
+                      <li>• Elise L. Wolff Elementary</li>
                       <li>• C.T. Sewell Elementary</li>
                       <li>• Gordon McCaw Elementary</li>
                       <li>• John C. Vanderburg Elementary</li>
@@ -217,8 +212,8 @@ export default function GreenValleyPage() {
                   <div>
                     <h5 className="font-bold text-slate-900 mb-2">Middle & High Schools</h5>
                     <ul className="text-slate-600 text-sm space-y-1">
-                      <li>• Green Valley High School (7/10)</li>
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Green Valley High School</li>
+                      <li>• Coronado High School</li>
                       <li>• Bob Miller Middle School</li>
                       <li>• Burkholder Middle School</li>
                       <li>• Greenspun Junior High</li>
@@ -292,21 +287,6 @@ export default function GreenValleyPage() {
                 that's a starter home or a single-story home for someone downsizing, looking to
                 downsize without leaving the community they love.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Green Valley offers something newer communities can't replicate—35 years of established
-                neighborhoods, proven schools, and a real sense of community. When clients tell me they
-                want tree-lined streets and neighbors who know each other's names, I show them Green Valley.
-                It's the original, and still one of the best."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
             </div>
           </section>
 

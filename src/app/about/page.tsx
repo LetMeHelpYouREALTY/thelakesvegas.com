@@ -252,10 +252,6 @@ export default function AboutPage() {
                     <div className="text-3xl font-bold text-blue-600 mb-1">500+</div>
                     <div className="text-sm text-slate-600">Transactions</div>
                   </div>
-                  <div className="bg-blue-50 rounded-lg p-6 text-center">
-                    <div className="text-3xl font-bold text-blue-600 mb-1">5.0★</div>
-                    <div className="text-sm text-slate-600">Realtor.com Rating</div>
-                  </div>
                 </div>
 
                 {/* Quick Services */}
@@ -394,7 +390,7 @@ export default function AboutPage() {
               What Clients Say About Dr. Jan Duffy
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              {agentStats.averageRating.toFixed(1)} stars across {agentStats.reviewCount} reviews on{" "}
+              Read client reviews on{" "}
               <a href={agentStats.reviewSourceUrl} target="_blank" rel="noopener noreferrer" className="underline">
                 {agentStats.reviewSourceName}
               </a>
